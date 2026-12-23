@@ -1,0 +1,51 @@
+{
+  "ambang_blokir": 0.7,
+  "uji_0.5": {
+    "accuracy": 0.9068,
+    "precision": 0.9314,
+    "recall": 0.8784,
+    "f1": 0.9041,
+    "confusion_matrix": [
+      [
+        1069,
+        74
+      ],
+      [
+        139,
+        1004
+      ]
+    ]
+  },
+  "uji_ambang_blokir": {
+    "accuracy": 0.9042,
+    "precision": 0.9611,
+    "recall": 0.8425,
+    "f1": 0.8979,
+    "confusion_matrix": [
+      [
+        1104,
+        39
+      ],
+      [
+        180,
+        963
+      ]
+    ]
+  },
+  "uji_hostname_baru_0.5": {
+    "accuracy": 0.9003,
+    "precision": 0.9283,
+    "recall": 0.8498,
+    "f1": 0.8873,
+    "confusion_matrix": [
+      [
+        1156,
+        69
+      ],
+      [
+        158,
+        894
+      ]
+    ]
+  }
+}

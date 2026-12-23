@@ -1,0 +1,18 @@
+# Satu nama host per baris; dicocokkan PERSIS (awalan www. diabaikan).
+google.com
+mail.google.com
+accounts.google.com
+classroom.google.com
+youtube.com
+github.com
+claude.ai
+wikipedia.org
+id.wikipedia.org
+bca.co.id
+klikbca.com
+bankmandiri.co.id
+bni.co.id
+bri.co.id
+tokopedia.com
+shopee.co.id
+elearning.itb.ac.id
